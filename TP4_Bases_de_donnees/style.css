@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; margin: 40px; }
+table { border-collapse: collapse; width: 100%; margin-top: 15px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+th { background: #1e3a5f; color: white; }
+form.fiche { max-width: 450px; }
+form.fiche label { display: block; font-weight: bold; margin-top: 12px; }
+form.fiche input, form.fiche select { width: 100%; padding: 8px; box-sizing: border-box; }
+button, a.bouton { display: inline-block; margin-top: 15px; padding: 8px 14px; border: 1px solid #1e3a5f; background: #1e3a5f; color: white; text-decoration: none; cursor: pointer; font-size: 14px; }
+form.inline { display: inline; }
+form.inline button { margin-top: 0; background: #b91c1c; border-color: #b91c1c; padding: 4px 8px; }
+.succes { background: #dcfce7; padding: 10px; margin-top: 10px; }
+.erreur { background: #fee2e2; padding: 10px; margin-top: 10px; }

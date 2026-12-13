@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire de candidature</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        form { max-width: 500px; }
+        label.titre { display: block; font-weight: bold; margin-top: 15px; }
+        input[type="text"], input[type="email"], input[type="number"], select, textarea {
+            width: 100%; padding: 8px; box-sizing: border-box;
+        }
+        button { margin-top: 20px; padding: 10px 20px; }
+    </style>
+</head>
+<body>
+
+    <h2>Formulaire de candidature</h2>
+
+    <form action="candidature.php" method="post">
+
+        <label class="titre">Nom *</label>
+        <input type="text" name="nom">
+
+        <label class="titre">Prénom *</label>
+        <input type="text" name="prenom">
+
+        <label class="titre">Email *</label>
+        <input type="email" name="email">
+
+        <label class="titre">Âge *</label>
+        <input type="number" name="age" min="1">
+
+        <label class="titre">Spécialité *</label>
+        <select name="specialite">
+            <option value="">-- Choisir --</option>
+            <option value="IA">Intelligence Artificielle</option>
+            <option value="Cybersecurite">Cybersecurite</option>
+            <option value="Cloud">Cloud Computing</option>
+        </select>
+
+        <label class="titre">Niveau *</label>
+        <input type="radio" name="niveau" value="1"> 1ere annee
+        <input type="radio" name="niveau" value="2"> 2eme annee
+        <input type="radio" name="niveau" value="3"> 3eme annee
+
+        <label class="titre">Compétences</label>
+        <input type="checkbox" name="competences[]" value="PHP"> PHP
+        <input type="checkbox" name="competences[]" value="Java"> Java
+        <input type="checkbox" name="competences[]" value="Python"> Python
+        <input type="checkbox" name="competences[]" value="JavaScript"> JavaScript
+
+        <label class="titre">Message de motivation *</label>
+        <textarea name="motivation" rows="5"></textarea>
+
+        <button type="submit">Déposer ma candidature</button>
+
+    </form>
+
+</body>
+</html>

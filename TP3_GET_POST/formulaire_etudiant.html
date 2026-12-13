@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire étudiant</title>
+</head>
+<body>
+
+    <h2>Formulaire étudiant</h2>
+
+    <form action="traitement_etudiant.php" method="post">
+
+        <label>Nom : </label>
+        <input type="text" name="nom">
+
+        <br><br>
+
+        <label>Prénom : </label>
+        <input type="text" name="prenom">
+
+        <br><br>
+
+        <label>Email : </label>
+        <input type="email" name="email">
+
+        <br><br>
+
+        <label>Âge : </label>
+        <input type="number" name="age" min="1">
+
+        <br><br>
+
+        <label>Spécialité : </label>
+        <select name="specialite">
+
+            <option value="IA">
+                Intelligence Artificielle
+            </option>
+
+            <option value="Cybersecurite">
+                Cybersecurite
+            </option>
+
+            <option value="Cloud">
+                Cloud Computing
+            </option>
+
+        </select>
+
+        <br><br>
+
+        <label>Niveau : </label>
+
+        <input type="radio" name="niveau" value="1">
+        1ere annee
+
+        <input type="radio" name="niveau" value="2">
+        2eme annee
+
+        <input type="radio" name="niveau" value="3">
+        3eme annee
+
+        <br><br>
+
+        <button type="submit">Envoyer</button>
+
+    </form>
+
+</body>
+</html>
